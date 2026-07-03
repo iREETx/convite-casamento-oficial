@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Comemoração de Casamento</title>
+  <meta name="description" content="Convite online para comemoração de casamento. O horário é definido automaticamente pelo link recebido." />
+  <meta property="og:title" content="Comemoração de Casamento" />
+  <meta property="og:description" content="Vamos comemorar nosso casamento com pessoas especiais. Confirme sua presença pelo link recebido." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/foto.jpeg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/foto.jpeg" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-photo" aria-hidden="true"></div>
+  <header class="site-header" id="inicio">
+    <nav class="nav" aria-label="Menu principal">
+      <a href="#inicio" class="brand">Nossa Comemoração</a>
+      <button class="menu-button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#historia">Mensagem</a>
+        <a href="#evento">Detalhes</a>
+        <a href="#rsvp">Confirmar</a>
+        <a href="#presentes">Presentes</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">Vamos comemorar esse novo capítulo</p>
+      <h1><span id="nomeNoiva">Nome da Noiva</span> <span class="amp">&</span> <span id="nomeNoivo">Nome do Noivo</span></h1>
+      <p class="hero-text" id="heroTexto">Nosso casamento civil será realizado em uma cerimônia reservada no cartório. Depois, queremos celebrar essa alegria com você.</p>
+      <div class="hero-actions">
+        <a href="#rsvp" class="button primary">Confirmar presença</a>
+        <a href="#evento" class="button secondary">Ver detalhes</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="countdown-section" aria-label="Contagem regressiva">
+      <p class="section-kicker">Falta pouco para celebrarmos</p>
+      <div class="countdown" id="countdown">
+        <div><strong id="dias">00</strong><span>Dias</span></div>
+        <div><strong id="horas">00</strong><span>Horas</span></div>
+        <div><strong id="minutos">00</strong><span>Minutos</span></div>
+        <div><strong id="segundos">00</strong><span>Segundos</span></div>
+      </div>
+    </section>
+
+    <section class="section story" id="historia">
+      <div class="section-title">
+        <p class="section-kicker">Com carinho</p>
+        <h2>Um momento simples, especial e cheio de significado</h2>
+      </div>
+      <div class="story-card">
+        <p>Decidimos oficializar nossa união no cartório de forma reservada, mas não queríamos deixar de comemorar esse momento com quem é importante para nós.</p>
+        <p id="historiaConviteTexto">Por isso, preparamos uma comemoração especial no restaurante. O link que você recebeu já mostra o horário correto do seu convite.</p>
+      </div>
+    </section>
+
+    <section class="section details" id="evento">
+      <div class="section-title">
+        <p class="section-kicker">Detalhes do convite</p>
+        <h2 id="eventoTitulo">Seu horário será definido pelo link recebido</h2>
+        <p class="muted-center" id="eventoSubtitulo">A cerimônia no cartório será reservada. Este convite é para a nossa comemoração no restaurante.</p>
+      </div>
+      <div class="cards-grid celebration-grid single-event-grid">
+        <article class="info-card">
+          <span class="icon">📅</span>
+          <h3>Data</h3>
+          <p id="dataEvento">Sábado, 00 de mês de 2026</p>
+        </article>
+        <article class="info-card highlight-card main-event-card">
+          <span class="icon" id="eventoIcone">💌</span>
+          <h3 id="eventoCardTitulo">Convite</h3>
+          <p><strong id="eventoNome">Use o link recebido</strong><br><span id="eventoHorario">Horário definido pelo convite</span></p>
+        </article>
+        <article class="info-card">
+          <span class="icon">📍</span>
+          <h3>Restaurante</h3>
+          <p><strong id="nomeLocal">Nome do Restaurante</strong><br><span id="enderecoLocal">Endereço completo do restaurante</span></p>
+          <a id="linkMapa" class="text-link" href="#" target="_blank" rel="noopener">Abrir no mapa</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section schedule">
+      <div class="section-title">
+        <p class="section-kicker">Programação</p>
+        <h2>Como será a comemoração</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span id="linhaHoraEvento">--</span><p id="linhaDescricaoEvento">Abra o link enviado pelos noivos para visualizar a programação correta.</p></div>
+      </div>
+      <p class="schedule-note" id="scheduleNote">O link enviado pelos noivos identifica automaticamente o seu convite. Não é necessário escolher almoço ou jantar.</p>
+    </section>
+
+    <section class="section rsvp" id="rsvp">
+      <div class="rsvp-content">
+        <div>
+          <p class="section-kicker">Confirmação</p>
+          <h2>Confirme sua presença</h2>
+          <p>Para organizarmos a reserva no restaurante, pedimos que confirme sua presença até <strong id="dataLimiteConfirmacao">00/00/2026</strong>.</p>
+          <p class="small-note" id="rsvpTextoHorario">O horário já vem definido pelo link que você recebeu. Assim evitamos confirmação no evento errado.</p>
+        </div>
+        <form id="rsvpForm" class="rsvp-form">
+          <div id="conviteRecebidoBox" class="invite-lock" hidden>
+            <span class="invite-lock-label">Seu convite</span>
+            <strong id="conviteRecebidoTitulo">Convite identificado</strong>
+            <p id="conviteRecebidoDetalhes">Confira abaixo a opção definida para você.</p>
+          </div>
+          <input type="hidden" id="tipoConvite" name="tipoConvite" value="" />
+          <label>
+            Nome completo
+            <input type="text" id="nomeConvidado" name="nome" placeholder="Digite seu nome" required />
+          </label>
+          <label>
+            Você vai comparecer?
+            <select id="presenca" name="presenca" required>
+              <option value="Sim, confirmo presença">Sim, confirmo presença</option>
+              <option value="Infelizmente não poderei ir">Infelizmente não poderei ir</option>
+            </select>
+          </label>
+          <label>
+            Mensagem para os noivos
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva uma mensagem, se quiser"></textarea>
+          </label>
+          <label class="honeypot" aria-hidden="true">
+            Não preencha este campo
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </label>
+          <p id="formStatus" class="form-status" hidden></p>
+          <button type="submit" id="botaoConfirmar" class="button primary full">Enviar confirmação</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section gifts" id="presentes">
+      <div class="section-title">
+        <p class="section-kicker">Presentes</p>
+        <h2>Sua presença já é o nosso maior presente</h2>
+      </div>
+      <div class="gift-card pix-gift-card">
+        <p>Nós não preparamos uma lista de presentes. Se desejar nos presentear, ficaremos muito felizes com uma contribuição para
+        nossa lua de mel, que nos ajudará a criar lembranças inesquecíveis.<br> Mas, se preferir escolher um presente, fique à vontade. Receberemos com muito carinho tudo aquilo que você escolher
+        pensando em nós.</p>
+        <button type="button" id="botaoPix" class="button primary">Presentear via Pix</button>
+      </div>
+    </section>
+
+    <section class="section faq">
+      <div class="section-title">
+        <p class="section-kicker">Informações úteis</p>
+        <h2>Dúvidas rápidas</h2>
+      </div>
+      <div class="faq-grid">
+        <details>
+          <summary>Este convite é para o cartório?</summary>
+          <p>Não. A cerimônia civil no cartório será apenas para nossos pais. Este convite é para a comemoração no restaurante.</p>
+        </details>
+        <details>
+          <summary>Qual traje devo usar?</summary>
+          <p id="faqTrajeTexto">Use um traje confortável e arrumado para a comemoração no restaurante.</p>
+        </details>
+        <details>
+          <summary>Posso levar acompanhante?</summary>
+          <p>Infelizmente o restaurante que escolhemos não comporta todos os nossos convidados, por isso, estamos convidando apenas
+          os mais próximos a nós para que não passe em branco. Agradecemos a compreensão.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Com carinho, <span id="rodapeNomes">Nome da Noiva & Nome do Noivo</span></p>
+    <a href="#inicio">Voltar ao topo</a>
+  </footer>
+
+  <div class="pix-modal" id="pixModal" hidden role="dialog" aria-modal="true" aria-labelledby="pixModalTitulo">
+    <div class="pix-modal-backdrop" data-close-pix></div>
+    <div class="pix-modal-card">
+      <button type="button" class="pix-close" data-close-pix aria-label="Fechar Pix">×</button>
+      <p class="section-kicker">Presente via Pix</p>
+      <h2 id="pixModalTitulo">Obrigado pelo carinho</h2>
+      <p class="pix-modal-text">Escaneie o QR Code ou clique no botão abaixo para abrir o link do Pix.</p>
+      <div class="pix-qr-frame">
+        <img id="pixQrCode" src="assets/qrcode-pix.svg" alt="QR Code Pix" />
+      </div>
+      <a id="pixLinkButton" class="button primary full pix-link-button" href="#" target="_blank" rel="noopener noreferrer">Abrir link do Pix</a>
+      <p id="pixStatus" class="pix-status" hidden></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
